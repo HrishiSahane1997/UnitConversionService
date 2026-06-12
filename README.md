@@ -37,7 +37,6 @@ Configured middleware includes:
 - HTTPS redirection
 - HTTP logging
 - Swagger UI (Development)
-- Health checks endpoint (`/health`)
 
 ## Run Locally
 
@@ -51,9 +50,6 @@ dotnet run --project .\UnitConversionService.Api\UnitConversionService.Api.cspro
 
 Swagger UI:
 - `https://localhost:xxxx/swagger` (port from launch profile output)
-
-Health check:
-- `GET /health`
 
 ## API Endpoints
 
@@ -69,6 +65,33 @@ Base route: `/api/conversions`
   "fromUnit": "m",
   "toUnit": "ft",
   "value": 12.5
+}
+```
+
+```json
+{
+  "category": "time",
+  "fromUnit": "s",
+  "toUnit": "ms",
+  "value": 60
+}
+```
+
+```json
+{
+  "category": "weight",
+  "fromUnit": "kg",
+  "toUnit": "g",
+  "value": 2
+}
+```
+
+```json
+{
+  "category": "temperature",
+  "fromUnit": "c",
+  "toUnit": "f",
+  "value": 24
 }
 ```
 
