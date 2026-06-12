@@ -48,7 +48,7 @@ dotnet build UnitConversionService.sln
 dotnet run --project .\UnitConversionService.Api\UnitConversionService.Api.csproj
 ```
 
-If the application opens with a security warning like “Connection not secure”, run the following command once:
+- `If the application opens with a security warning like “Connection not secure”, run the following command once:
 ```powershell
 dotnet dev-certs https --trust
 ```
