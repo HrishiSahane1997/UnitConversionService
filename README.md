@@ -48,6 +48,10 @@ dotnet build UnitConversionService.sln
 dotnet run --project .\UnitConversionService.Api\UnitConversionService.Api.csproj
 ```
 
+If the application opens with a security warning like “Connection not secure”, run the following command once:
+```dotnet dev-certs https --trust
+```
+
 Swagger UI:
 - `https://localhost:xxxx/swagger` (port from launch profile output)
 
