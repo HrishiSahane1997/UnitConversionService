@@ -1,0 +1,6 @@
+@UnitConversionService.Api_HostAddress = http://localhost:5267
+
+GET {{UnitConversionService.Api_HostAddress}}/conversions/
+Accept: application/json
+
+###
