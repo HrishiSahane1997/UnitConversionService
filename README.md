@@ -52,6 +52,7 @@ dotnet run --project .\UnitConversionService.Api\UnitConversionService.Api.cspro
 ```powershell
 dotnet dev-certs https --trust
 ```
+Then restart the application:
 
 Swagger UI:
 - `https://localhost:xxxx/swagger` (port from launch profile output)
