@@ -49,7 +49,8 @@ dotnet run --project .\UnitConversionService.Api\UnitConversionService.Api.cspro
 ```
 
 If the application opens with a security warning like “Connection not secure”, run the following command once:
-```dotnet dev-certs https --trust
+```powershell
+dotnet dev-certs https --trust
 ```
 
 Swagger UI:
